@@ -1,6 +1,6 @@
 # Personal Portfolio 
 
-AI Engineer with expertise in **building production-grade agentic AI applications with governance** including **harness engineering** and **spec-driven development** to automate software engineering workflows. Practical experience developing **machine learning pipelines**, **retrieval augmented generation (RAG)** with **knowledge graphs** and **vector databases**, **multi-agent AI systems** and **multimodal LLM fine-tuning**. Proficient in **deploying AI/ML solutions** as **scalable and secure API services** using **container orchestration** and **cloud infrastructure**.
+AI Engineer with expertise in building agentic AI applications into production with governance. Practical experience developing RAG systems with knowledge graphs and vector databases, multi-agent AI architectures, LLM fine-tuning and machine learning pipelines. Proficient in deploying AI/ML solutions as scalable and secure API services using container orchestration and cloud infrastructure to deliver business impact. Proven ability to take ownership of product development and iterate from user feedback while translating technical decisions to non-technical stakeholders.
 
 ## AI Engineering Specializations
  
