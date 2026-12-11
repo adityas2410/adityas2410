@@ -14,12 +14,12 @@ AI Engineer with expertise in **building production-grade agentic AI application
 
 ## Enterprise AI Methodology
 
-* **Business requirements and stakeholder alignment:** Understand business objectives, operational workflows, stakeholder expectations and existing infrastructure to identify opportunities where AI can deliver measurable value.
-* **System architecture and design:** Translate business requirements into scalable and maintainable system architectures, considering data pipelines, system integrations, infrastructure constraints and engineering trade-offs.
-* **Applied AI and LLM engineering:** Select appropriate AI models, agentic architectures, retrieval strategies, tool integrations and model adaptation techniques based on task complexity, performance requirements and operational costs.
-* **Reliability, security and governance:** Design systems with robust error handling, data privacy, access control, policy enforcement, human oversight, auditability and observability to mitigate operational risks.
-* **Evaluation, business impact and ROI:** Define technical and business success metrics to evaluate accuracy, reliability, latency, operational costs, productivity gains and return on investment.
-* **Testing and production deployment:** Validate system behaviour through component-level and end-to-end testing, deploy solutions to production infrastructure, monitor performance and continuously iterate based on operational data and stakeholder feedback.
+1. **Business requirements and stakeholder alignment:** Understand business objectives, operational workflows, stakeholder expectations and existing infrastructure to identify opportunities where AI can deliver measurable value.
+2. **System architecture and design:** Translate business requirements into scalable and maintainable system architectures, considering data pipelines, system integrations, infrastructure constraints and engineering trade-offs.
+3. **Applied AI and LLM engineering:** Select appropriate AI models, agentic architectures, retrieval strategies, tool integrations and model adaptation techniques based on task complexity, performance requirements and operational costs.
+4. **Reliability, security and governance:** Design systems with robust error handling, data privacy, access control, policy enforcement, human oversight, auditability and observability to mitigate operational risks.
+5. **Evaluation, business impact and ROI:** Define technical and business success metrics to evaluate accuracy, reliability, latency, operational costs, productivity gains and return on investment.
+6. **Testing and production deployment:** Validate system behaviour through component-level and end-to-end testing, deploy solutions to production infrastructure, monitor performance and continuously iterate based on operational data and stakeholder feedback.
 
 ## Featured Projects
 
